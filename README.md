@@ -49,13 +49,8 @@ Open in browser:
 http://localhost:3000
 ```
 
-## 📸 Screenshots
 
-(Add your project screenshots here)
 
-## 🌐 Deployment
-
-This project can be easily deployed using Vercel.
 
 ## 🙋‍♀️ Author
 
